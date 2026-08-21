@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+*.log
+*_11x16_preview.png
+*_55x80cm_300dpi.png

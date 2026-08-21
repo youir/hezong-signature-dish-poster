@@ -1,0 +1,13 @@
+{
+  "name": "hezong-signature-dish-poster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Codex skill for 观江澜 55×80cm signature-dish KT-board posters",
+  "type": "module",
+  "scripts": {
+    "check": "node --check scripts/compose_poster.mjs && node --check scripts/verify_poster.mjs"
+  },
+  "dependencies": {
+    "sharp": ">=0.32.6 <1"
+  }
+}
